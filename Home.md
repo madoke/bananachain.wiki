@@ -1,9 +1,9 @@
-# Some theory on blockchain technology
+# Blockchain, the new meta
 
-New projects are blooming on the blockchain space, and attention starts to shift from cryptocurrencies to alternative applications. However, most of the information available on blockchain technology is still tightly coupled with the idea of digital money, mostly due to bitcoin being the most popular implementation. In this article I will try to derive a more generic interpretation of what is the blockchain technology, based on the original whitepaper by Satoshi Nakamoto.
+New projects are blooming on the blockchain space, and attention starts to shift from cryptocurrencies to alternative applications. However, most of the information available on blockchain technology is still tightly coupled with the idea of digital money, mostly due to bitcoin being the first and most popular implementation. In this article I will try to derive a more generic interpretation of what is the blockchain technology, based on the [original whitepaper](https://bitcoin.org/bitcoin.pdf) by Satoshi Nakamoto.
 
-A blockchain is a distributed database, where existing information is probably immutable, and new information is added via a consensus mechanism
-- me
+> A blockchain is a distributed database, where existing data is **probably** immutable, and new data is added via consensus mechanism
+> - me
 
 ## Definition of block
 We can think of blocks as the underlying data structures that actually hold the information on our database. They can store pretty much any kind of digital data. For the sake of simplicity, we’ll consider that a block is made of two fields: data and hash. While the data field can store arbitrary information, the hash is calculated, based on the contents of the block (the data field in this case). A block’s integrity is determined by checking the block’s hash.
@@ -29,7 +29,7 @@ Whenever a new block is found, the node broadcasts it to the network. Other node
 
 ## What now ?
 Blockchain technology is still gaining traction, and as it does so, lots of people are writing about it. There’s a variety of information online, some of it might be incorrect, so always check your sources, and most definitely don’t stick just to this article. Here’s a couple of resources that got me started:
-Bitcoin Whitepaper: Bitcoin: A Peer-to-Peer Electronic Cash System
-Ethereum Whitepaper: A Next-Generation Smart Contract and Decentralized
-Epicenter Podcast
-Unchained Podcast
+- Bitcoin Whitepaper: Bitcoin: A Peer-to-Peer Electronic Cash System
+- Ethereum Whitepaper: A Next-Generation Smart Contract and Decentralized Application Platform
+- Epicenter Podcast
+- Unchained Podcast
