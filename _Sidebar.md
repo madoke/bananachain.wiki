@@ -1,0 +1,1 @@
+Some Sidebar for the wiki
