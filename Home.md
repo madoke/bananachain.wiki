@@ -3,16 +3,20 @@
 New projects are blooming on the blockchain space, and attention starts to shift from cryptocurrencies to alternative applications. However, most of the information available on blockchain technology is still tightly coupled with the idea of digital money, mostly due to bitcoin being the first and most popular implementation. In this article I will try to derive a more generic interpretation of what is the blockchain technology, based on the [original whitepaper](https://bitcoin.org/bitcoin.pdf) by Satoshi Nakamoto.
 
 > A blockchain is a distributed database, where existing data is **probably** immutable, and new data is added via consensus mechanism
-> - me
+> -me
 
 ## Definition of block
 We can think of blocks as the underlying data structures that actually hold the information on our database. They can store pretty much any kind of digital data. For the sake of simplicity, we’ll consider that a block is made of two fields: data and hash. While the data field can store arbitrary information, the hash is calculated, based on the contents of the block (the data field in this case). A block’s integrity is determined by checking the block’s hash.
 
-Simplified representation of a block
+![Block](https://github.com/madoke/bananachain/raw/master/img/block.png)
 
 ## Linking blocks together
 Every new block that is added to the chain (with the exception of the first) contains a field with the hash of the previous block. This field is included in the block’s hash, which not only gets the blocks to form a chain, but also implies, that if an individual block is changed, all the blocks starting from it would have to be rehashed. A chain is valid if all the blocks are also valid.
-Blocks are linked together by including the hash of the previous block on the current blockAdding new blocks
+Blocks are linked together by including the hash of the previous block on the current block
+
+![Blockchain](https://github.com/madoke/bananachain/raw/master/img/blockchain.png)
+
+## Adding new blocks
 There are different methods for generating new blocks. I’ll focus on “Proof of Work”, which is used on the bitcoin blockchain. Using PoW, a block is considered valid, if its hash begins with a number of zero bits. In order to implement the PoW, a field called nonce, which is also part of the hash, is incremented until a hash is found that satisfies the PoW. A really dumb and simple mining algorithm could be like this:
 ```java
 while(true) {
@@ -28,8 +32,7 @@ while(true) {
 Whenever a new block is found, the node broadcasts it to the network. Other nodes validate the block and accept it if its valid. The longest chain, which has the biggest proof of work, is always considered the valid one, so when nodes receive and accept the new block, they discard the previous chain. In the case that two nodes broadcast more than one different valid blocks at the same time, nodes will store all the possible chains and start working on the first one they’ve received. The alternative chains will be discarded or replace the current one, when the next block is found.
 
 ## What now ?
-Blockchain technology is still gaining traction, and as it does so, lots of people are writing about it. There’s a variety of information online, some of it might be incorrect, so always check your sources, and most definitely don’t stick just to this article. Here’s a couple of resources that got me started:
-- Bitcoin Whitepaper: Bitcoin: A Peer-to-Peer Electronic Cash System
-- Ethereum Whitepaper: A Next-Generation Smart Contract and Decentralized Application Platform
-- Epicenter Podcast
-- Unchained Podcast
+Blockchain technology is still gaining traction, and as it does so, lots of people are writing about it. There’s a variety of information online, some of it might be incorrect, so always check your sources, and most definitely don’t stick just to this article. Here’s a couple of resources:
+- [Bitcoin Whitepaper: Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf)
+- [Ethereum Whitepaper: A Next-Generation Smart Contract and Decentralized Application Platform](https://github.com/ethereum/wiki/wiki/White-Paper)
+- [Nakamoto Institute](http://nakamotoinstitute.org/)
