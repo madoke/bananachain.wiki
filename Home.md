@@ -2,19 +2,19 @@
 
 New projects are blooming on the blockchain space, and attention starts to shift from cryptocurrencies to alternative applications. However, most of the information available on blockchain technology is still tightly coupled with the idea of digital money, mostly due to bitcoin being the first and most popular implementation. In this article I will try to derive a more generic interpretation of what is the blockchain technology, based on the [original whitepaper](https://bitcoin.org/bitcoin.pdf) by Satoshi Nakamoto.
 
-> A blockchain is a distributed database, where existing data is **probably** immutable, and new data is added via consensus mechanism
-> -me
+> A blockchain is a distributed database, where existing data is **probably** immutable, and new data is added via **consensus** mechanism.
+>  <br /> - *madoke*
 
 ## Definition of block
 We can think of blocks as the underlying data structures that actually hold the information on our database. They can store pretty much any kind of digital data. For the sake of simplicity, we’ll consider that a block is made of two fields: data and hash. While the data field can store arbitrary information, the hash is calculated, based on the contents of the block (the data field in this case). A block’s integrity is determined by checking the block’s hash.
 
-![Block](https://github.com/madoke/bananachain/raw/master/img/block.png)
+![Block](https://github.com/madoke/bananachain/raw/master/bananachain-wiki/img/block.png)
 
 ## Linking blocks together
 Every new block that is added to the chain (with the exception of the first) contains a field with the hash of the previous block. This field is included in the block’s hash, which not only gets the blocks to form a chain, but also implies, that if an individual block is changed, all the blocks starting from it would have to be rehashed. A chain is valid if all the blocks are also valid.
 Blocks are linked together by including the hash of the previous block on the current block
 
-![Blockchain](https://github.com/madoke/bananachain/raw/master/img/blockchain.png)
+![Blockchain](https://github.com/madoke/bananachain/raw/master/bananachain-wiki/img/blockchain.png)
 
 ## Adding new blocks
 There are different methods for generating new blocks. I’ll focus on “Proof of Work”, which is used on the bitcoin blockchain. Using PoW, a block is considered valid, if its hash begins with a number of zero bits. In order to implement the PoW, a field called nonce, which is also part of the hash, is incremented until a hash is found that satisfies the PoW. A really dumb and simple mining algorithm could be like this:
