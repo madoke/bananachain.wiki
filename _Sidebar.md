@@ -1,6 +1,6 @@
 # Table of Contents 
-## Vision
-- Why Blockchain
+## Introduction
+- [Blockchain, the new meta](#blockchain-new-meta)
 ## Basics
 - Block
 - Blocks Linked Together
