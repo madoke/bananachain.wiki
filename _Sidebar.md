@@ -2,8 +2,8 @@
 ## Introduction
 - [Origins](#origins)
 - [Blockchain, the new meta](#blockchain-the-new-meta)
-- [What is a blockchain ?](#what-is-a-blockchain)
 ## Basics
+- [What is a blockchain ?](#what-is-a-blockchain)
 - Block
 - Blocks Linked Together
 ## Consensus
