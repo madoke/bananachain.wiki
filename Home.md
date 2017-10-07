@@ -1,4 +1,4 @@
-[# Blockchain, the new meta](#blockchain-new-meta)
+# [Blockchain, the new meta](#blockchain-new-meta)
 
 New projects are blooming on the blockchain space, and attention starts to shift from cryptocurrencies to alternative applications. However, most of the information available on blockchain technology is still tightly coupled with the idea of digital money, mostly due to bitcoin being the first and most popular implementation. In this article I will try to derive a more generic interpretation of what is the blockchain technology, based on the [original whitepaper](https://bitcoin.org/bitcoin.pdf) by Satoshi Nakamoto.
 
