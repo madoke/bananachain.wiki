@@ -1,7 +1,13 @@
-# Vision 
+# Table of Contents 
+## Vision
 - Why Blockchain
-# Basics
+## Basics
 - Block
 - Blocks Linked Together
-- Consensus
+## Consensus
+- Proof of Work
+- Proof of Stake
+- Zero Knowledge Proof
+## Incentives
 - Incentives
+- Other Applications
