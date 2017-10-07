@@ -1,6 +1,6 @@
 # Table of Contents 
 ## Introduction
-- [Blockchain, the new meta](#blockchain-new-meta)
+- [Blockchain, the new meta](#blockchain-the-new-meta)
 ## Basics
 - Block
 - Blocks Linked Together
