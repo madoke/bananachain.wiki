@@ -4,7 +4,7 @@
 - [Blockchain, the new meta](#blockchain-the-new-meta)
 ## Basics
 - [What is a blockchain ?](#what-is-a-blockchain-)
-- [Definition of block](#definition-of-block)
+- [Definition of block](#definition-ofblock)
 - Blocks Linked Together
 ## Consensus
 - Proof of Work
