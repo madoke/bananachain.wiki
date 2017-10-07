@@ -1,13 +1,18 @@
-# Origins
+# Introduction
+
+## Origins
 Made popular by Satoshi Nakamoto in 2008, the blockchain technology stands on the shoulders of previous researches like [Peer to Peer](https://pt.wikipedia.org/wiki/Peer-to-peer), [Public Key Cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography), [Timestamping](https://en.wikipedia.org/wiki/Trusted_timestamping) and Adam Back's [Hashcash](http://www.hashcash.org/papers/hashcash.pdf). With a remarkable orchestration of such technologies, Satoshi proposes an approach to solving the [double spending](https://en.wikipedia.org/wiki/Double-spending) problem on a peer to peer network, making it possible for all peers to agree on a distributed ledger, which is so far the strongest known approach for a decentralised currency and economy, [Bitcoin](https://bitcoin.org/bitcoin.pdf).
 
-# Blockchain, the new meta
+## Blockchain, the new meta
 Since its original appearance with bitcoin, projects started bloom on the blockchain space, and attention slowly shifting from cryptocurrencies to alternative applications like [Ethereum](https://github.com/ethereum/wiki/wiki/White-Paper). However, most of the information available on blockchain technology is still tightly coupled with the idea of digital money, mostly due to bitcoin being the first and most popular implementation. In this article I will try to derive a more generic interpretation of what is blockchain technology.
 
-# What is a blockchain ?
+# Basics
+
+## What is a blockchain ?
 
 > A blockchain is a distributed database, where existing data is **probably** immutable, and new data is added via **consensus** mechanism.
 >  <br /> - *madoke*
+
 
 ## Definition of block
 We can think of blocks as the underlying data structures that actually hold the information on our database. They can store pretty much any kind of digital data. For the sake of simplicity, we’ll consider that a block is made of two fields: data and hash. While the data field can store arbitrary information, the hash is calculated, based on the contents of the block (the data field in this case). A block’s integrity is determined by checking the block’s hash.
