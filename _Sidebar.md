@@ -1,1 +1,4 @@
-Some Sidebar for the wiki
+- Block
+- Blocks Linked Together
+- Consensus
+- Incentives
