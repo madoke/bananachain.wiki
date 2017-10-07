@@ -9,6 +9,7 @@ Since its original appearance with bitcoin, projects started bloom on the blockc
 # Basics
 
 ## What is a blockchain ?
+While there are different interpretations and implementations, we can look to blockchains as data stores which run on a decentralised infrastructure while agreeing on a common set of stored information. The game changing difference from traditional data stores is that blockchains remove the element of trust between two parties exchanging information in the data store because none of them is able to corrupt the data without significant effort (CPU, electricity, money), and both of them are able to validate and help maintain the data secure.
 
 > A blockchain is a distributed database, where existing data is **probably** immutable, and new data is added via **consensus** mechanism.
 >  <br /> - *madoke*
