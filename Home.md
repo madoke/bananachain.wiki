@@ -16,7 +16,7 @@ While there are different interpretations and implementations, we can look to bl
 
 
 ## Definition of block
-We can think of blocks as the underlying data structures that actually hold the information on our database. They can store pretty much any kind of digital data. For the sake of simplicity, we’ll consider that a block is made of two fields: data and hash. While the data field can store arbitrary information, the hash is calculated, based on the contents of the block (the data field in this case). A block’s integrity is determined by checking the block’s hash.
+We can think of blocks as the underlying data structures that actually hold the information on our database. The They're made up of several fields and can store pretty much any kind of digital data. When looking at an individual block, we need to consider two important fields: **data** and **hash**. While the first stores the actual block's data, the latter is calculated, based on the other fields. A block’s integrity is determined by checking the block’s hash against the specific blockchain rules.
 
 ![Block](https://github.com/madoke/bananachain/raw/master/bananachain-wiki/img/block.png)
 
