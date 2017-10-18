@@ -41,7 +41,7 @@ while(true) {
 ## Consensus
 Whenever a new block is found, the node broadcasts it to the network. Other nodes validate the block and accept it if its valid. The longest chain, which has the biggest proof of work, is always considered the valid one, so when nodes receive and accept the new block, they discard the previous chain. In the case that two nodes broadcast more than one different valid blocks at the same time, nodes will store all the possible chains and start working on the first one they’ve received. The alternative chains will be discarded or replace the current one, when the next block is found.
 
-## What now ?
+## Resources
 Blockchain technology is still gaining traction, and as it does so, lots of people are writing about it. There’s a variety of information online, some of it might be incorrect, so always check your sources, and most definitely don’t stick just to this article. Here’s a couple of resources:
 - [Bitcoin Whitepaper: Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf)
 - [Ethereum Whitepaper: A Next-Generation Smart Contract and Decentralized Application Platform](https://github.com/ethereum/wiki/wiki/White-Paper)
