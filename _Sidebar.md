@@ -6,6 +6,6 @@
 - [What is a blockchain ?](#what-is-a-blockchain-)
 - [Definition of block](#definition-ofblock)
 - [Linking Blocks Together](#linking-blockstogether)
+- [Adding New Blocks](#adding-newblocks)
 ## [Consensus](#consensus)
-- [Proof of Work](#proof-of-work)
 ## [Resources](#resources)
